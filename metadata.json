@@ -1,0 +1,7 @@
+{
+  "name": "Multithreading Exam System",
+  "description": "A high-concurrency online examination platform simulating multithreaded session management, auto-submission, and real-time AI evaluations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
